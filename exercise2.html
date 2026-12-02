@@ -1,1 +1,42 @@
-   <!-- Write your code here -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Menu</title>
+
+    <style>
+        #menu {
+            width: 200px;
+            padding: 25px 20px;
+            background-color: lightblue;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        .hide {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="btn">Toggle Menu</button>
+
+    <div id="menu" class="hide">
+        This is the menu content.
+    </div>
+
+    <script>
+        let btn = document.getElementById("btn");
+        let menu = document.getElementById("menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hide");
+        });
+    </script>
+
+</body>
+</html>
