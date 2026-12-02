@@ -1,1 +1,27 @@
-  <!-- Write your code here -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Like Button</title>
+</head>
+
+<body>
+
+    <button id="likeBtn">❤️ Like</button>
+    <span id="count">0</span>
+
+    <script>
+        let likeBtn = document.getElementById("likeBtn");
+        let count = document.getElementById("count");
+
+        let likes = 0;
+
+        likeBtn.addEventListener("click", () => {
+            likes++;
+            count.textContent = likes;
+        });
+    </script>
+
+</body>
+</html>
